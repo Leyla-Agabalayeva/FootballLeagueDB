@@ -1,0 +1,5 @@
+﻿{
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=Leyla-Comp;Database=FootBallDB;Integrated Security=True;Encrypt=False;TrustServerCertificate=True;"
+  }
+}
